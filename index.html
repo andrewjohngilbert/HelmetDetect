@@ -1,151 +1,133 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-81D6829LG0');
-</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
 
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="Our research aims to create a helmet detector framework as a preliminary step for re-identification using a limited dataset. Specifically, we detected jockeys' helmets throughout a 205-second race with six disjointed outdoor cameras, addressing challenges like occlusion and varying illumination.">
-  <meta property="og:title" content="Detection and Re-Identification in the case of Horse Racing"/>
-  <meta property="og:description" content="Our research aims to create a helmet detector framework as a preliminary step for re-identification using a limited dataset. Specifically, we detected jockeys' helmets throughout a 205-second race with six disjointed outdoor cameras, addressing challenges like occlusion and varying illumination."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/HelmetDetect/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/dear_Teaser.png" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="Detection and Re-Identification in the case of Horse Racing">
-  <meta name="twitter:description" content="Our research aims to create a helmet detector framework as a preliminary step for re-identification using a limited dataset. Specifically, we detected jockeys' helmets throughout a 205-second race with six disjointed outdoor cameras, addressing challenges like occlusion and varying illumination.">
-  <meta property="og:title" content="Detection and Re-Identification in the case of Horse Racing">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="asserts/HelmetDetect_TeaserSmall.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="Machine Learning, Horse Racing, Video Understanding,andrew Gilbert, Will Binnings,Sadegh Rahmani, Xu Dong ">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
   <title>Detection and Re-Identification in the case of Horse Racing</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <meta name="description" content="Our research aims to create a helmet detector framework as a preliminary step for re-identification using a limited dataset. Specifically, we detected jockeys&#x27; helmets throughout a 205-second race with six disjointed outdoor cameras, addressing challenges like occlusion and varying illumination.">
+  <meta name="keywords" content="Machine Learning, Horse Racing, Video Understanding,andrew Gilbert, Will Binnings,Sadegh Rahmani, Xu Dong ">
+  <meta name="author" content="Will Binning, Sadegh Rahmani, Xu Dong, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/HelmetDetect/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/HelmetDetect/">
+  <meta property="og:title" content="Detection and Re-Identification in the case of Horse Racing">
+  <meta property="og:description" content="Our research aims to create a helmet detector framework as a preliminary step for re-identification using a limited dataset. Specifically, we detected jockeys&#x27; helmets throughout a 205-second race with six disjointed outdoor cameras, addressing challenges like occlusion and varying illumination.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/HelmetDetect/assets/HelmetDetect_Model.jpg">
+  <meta property="og:image:width" content="1133">
+  <meta property="og:image:height" content="194">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Detection and Re-Identification in the case of Horse Racing">
+  <meta name="twitter:description" content="Our research aims to create a helmet detector framework as a preliminary step for re-identification using a limited dataset. Specifically, we detected jockeys&#x27; helmets throughout a 205-second race with six disjointed outdoor cameras, addressing challenges like occlusion and varying illumination.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/HelmetDetect/assets/HelmetDetect_Model.jpg">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Detection and Re-Identification in the case of Horse Racing">
+  <meta name="citation_author" content="Will Binning">
+  <meta name="citation_author" content="Sadegh Rahmani">
+  <meta name="citation_author" content="Xu Dong">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="Conference on Visual Media Production (CVMP)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/HelmetDetect/assets/WillHorseDetectionCVMPPaper.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Detection and Re-Identification in the case of Horse Racing",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Will Binning"
+      },
+      {
+        "@type": "Person",
+        "name": "Sadegh Rahmani"
+      },
+      {
+        "@type": "Person",
+        "name": "Xu Dong"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
+    ],
+    "datePublished": "2024",
+    "url": "https://andrewjohngilbert.github.io/HelmetDetect/",
+    "description": "Our research aims to create a helmet detector framework as a preliminary step for re-identification using a limited dataset. Specifically, we detected jockeys' helmets throughout a 205-second race with six disjointed outdoor cameras, addressing challenges like occlusion and varying illumination.",
+    "image": "https://andrewjohngilbert.github.io/HelmetDetect/assets/HelmetDetect_Model.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "Conference on Visual Media Production (CVMP)"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Detection and Re-Identification in the case of Horse Racing</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="https://www.linkedin.com/in/will-binning-66a9b7221/" target="_blank">Will Binning</a><sup></sup>,</span>               
-              <span class="author-block">
-                <a href="https://www.linkedin.com/in/sadegh-rahmani" target="_blank">Sadegh Rahmani</a><sup></sup>,</span>
-                <span class="author-block">
-                  <a href="www.linkedin.com/in/xudong-442302166" target="_blank">Xu Dong</a><sup></sup>,</span>
-                  <span class="author-block">
-                    <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup></sup>,</span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <span class="author-block">Unviersity of Surrey <br> <a href="https://www.cvmp-conference.org/2024/" target="_blank">Conference on Visual Media Production 2024</a>             
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/HelmetDetect/assets/WillHorseDetectionCVMPPaper.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- Poster PDF link -->
-                     
-                   <span class="link-block">
-                      <a href="assets/HelmetDetectPoster.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Poster</span>
-                    </a>
-                  </span>
-                
- 
-                  <!-- Github link -->
-                   <!--
-                <span class="link-block">
-                    <a href="https://github.com/SadeghRahmaniB/DEAR" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-                -->
-              
-
-                
-            </div>
-          </div>
-        </div>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Detection and Re-Identification in the case of Horse Racing</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/will-binning-66a9b7221/" target="_blank" rel="noopener">Will Binning</a>,</span>
+        <span class="author-block"><a href="https://www.linkedin.com/in/sadegh-rahmani" target="_blank" rel="noopener">Sadegh Rahmani</a>,</span>
+        <span class="author-block"><a href="https://www.linkedin.com/in/xudong-442302166" target="_blank" rel="noopener">Xu Dong</a>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a></span>
+      </div>
+      <div class="affiliations">
+        <span>University of Surrey</span>
+      </div>
+      <p class="venue"><a href="https://www.cvmp-conference.org/2024/" target="_blank" rel="noopener">Conference on Visual Media Production (CVMP) 2024</a></p>
+      <div class="publication-links">
+        <a class="button" href="assets/WillHorseDetectionCVMPPaper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="assets/HelmetDetectPoster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Poster</span></a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-
-<!-- Teaser Image-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/HelmetDetect_Model.jpg">
-      <h2 class="subtitle has-text-centered">
-        The model segments helmets from RGB images and utilizes a multi-class classifier to train the helmet detector. The final output is an annotated MP4 video, where helmet bounding boxes are colour-coded to represent the five distinct classes.
-      </h2>
+      <img src="assets/HelmetDetect_Model.jpg" alt="The model segments helmets from RGB images and utilizes a multi-class classifier to train the helmet detector" width="1133" height="194">
+      <p class="figure-caption">The model segments helmets from RGB images and utilizes a multi-class classifier to train the helmet detector. The final output is an annotated MP4 video, where helmet bounding boxes are colour-coded to represent the five distinct classes.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -157,78 +139,53 @@
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-<!-- Confusion Image-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/HelmetDetect_TeaserConfusionMatrix.jpg">
-      <h2 class="subtitle has-text-centered">
-        Confusion matrix for individual classes on each angle. Values are percentages of total frames that the class has been successfully annotated. After running through the model, these values were manually verified to remove false positives but do not account for frames where the class is not present.
-      </h2>
+      <h2 class="title is-3">Results</h2>
+      <img src="assets/HelmetDetect_TeaserConfusionMatrix.jpg" alt="Confusion matrix for individual classes on each angle" width="923" height="550" loading="lazy">
+      <p class="figure-caption is-long">Confusion matrix for individual classes on each angle. Values are percentages of total frames that the class has been successfully annotated. After running through the model, these values were manually verified to remove false positives but do not account for frames where the class is not present.</p>
     </div>
   </div>
-</section>
-<!-- End Confusion video -->
+  </section>
 
-
-<!-- Paper poster -->
-
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section is-band" id="poster">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="assets/HelmetDetectPoster.pdf" width="100%" height="1000">
-          </iframe>
-        
+      <h2 class="title is-3">Poster</h2>
+      <iframe class="document-embed" src="assets/HelmetDetectPoster.pdf" title="Poster: Detection and Re-Identification in the case of Horse Racing" loading="lazy"></iframe>
+      <div class="publication-links">
+        <a class="button" href="assets/HelmetDetectPoster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Open the poster</span></a>
       </div>
     </div>
   </section>
 
-<!--End paper poster -->
-
-
-<!--BibTex citation -->
   <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Binnings:HelmetDetect:CVMP:2024,
-        AUTHOR = Binning, Will and Rahmani, Sadegh and Dong, Xu and Gilbert, Andrew ",
-        TITLE = "Detection and Re-Identification in the case of Horse Racing",
-        BOOKTITLE = "Conference on Visual Media Production (CVMP'24)",
-        YEAR = "2024",
-        }</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Binnings:HelmetDetect:CVMP:2024,
+  author    = {Binning, Will and Rahmani, Sadegh and Dong, Xu and Gilbert, Andrew},
+  title     = {Detection and Re-Identification in the case of Horse Racing},
+  booktitle = {Conference on Visual Media Production (CVMP'24)},
+  year      = {2024}
+}</code></pre>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FHelmetDetect%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FHelmetDetect%2F&amp;text=Detection%20and%20Re-Identification%20in%20the%20case%20of%20Horse%20Racing" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
